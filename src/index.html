@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acceso • Neo</title>
+
+    <!-- Tailwind CSS v4.0.0 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Flowbite v4.0.0 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.0/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome v7.0.1 (CSS + JS) -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+
+      #app {
+        display: grid;
+        height: 100dvh;
+        grid-template-rows: auto 1fr auto;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      main {
+        overflow-y: auto;
+        overflow-x: hidden;
+        width: 100vw;
+        scrollbar-gutter: stable;
+      }
+
+      footer {
+        position: sticky;
+        bottom: 0;
+        z-index: 10;
+      }
+
+      main {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(56, 189, 248, 0.7) rgba(255, 255, 255, 0.08);
+      }
+
+      main::-webkit-scrollbar {
+        width: 10px;
+      }
+
+      main::-webkit-scrollbar-track {
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 9999px;
+      }
+
+      main::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #22d3ee, #a78bfa);
+        border-radius: 9999px;
+        border: 2px solid rgba(0, 0, 0, 0.6);
+      }
+
+      main::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #06b6d4, #8b5cf6);
+      }
+    </style>
+  </head>
+
+  <body class="bg-black text-black overflow-x-hidden">
+    <div id="app">
+      <header
+        class="h-24 bg-black backdrop-blur border-b border-white/10 flex items-center px-6"
+      >
+        <div class="flex items-center gap-3">
+          <span class="material-icons text-cyan-400">rocket</span>
+          <span class="font-semibold tracking-wide text-red-400">JCC Producciones</span>
+        </div>
+      </header>
+
+      <main class="relative">
+        <div
+          class="flex flex-col items-center justify-center min-h-screen bg-green-200"
+        >
+          <h1 class="text-2xl text-center text-red-600">
+            Hello, <span id="title">JCC</span>!
+          </h1>
+          <img
+            class="my-4 rounded-4xl border-4 border-white"
+            alt="logo"
+            src="https://ripple.livecodes.pages.dev/livecodes/assets/templates/typescript.svg"
+          />
+          <p>You clicked <span id="counter">0</span> times.</p>
+          <button
+            id="counter-button"
+            class="mt-2 px-4 py-2 bg-red-600 text-white rounded-xl border-4 border-white hover:bg-green-200 hover:text-blue-400"
+          >
+            Press
+          </button>
+        </div>
+      </main>
+
+                
+
+      <footer
+        class="h-24 bg-black backdrop-blur border-t border-white/10 flex items-center justify-center px-6"
+      >
+        <div
+          class="container mx-auto flex flex-col md:flex-row items-center justify-between"
+        >
+          <p class="text-lg font-semibold mr-4 uppercase py-4 text-red-400">
+            &copy; JCC Producciones - <span id="date-display"></span>
+          </p>
+          <div class="mb-4 md:mb-0 flex items-center text-red-400">
+            <p class="text-lg font-semibold mr-4 uppercase">Síguenos</p>
+            <div class="flex space-x-4">
+              <a
+                href="https://www.facebook.com/JulioCorbaz"
+                target="_blank"
+                aria-label="Síguenos en Facebook"
+                class="text-[#1877F2] hover:opacity-80 transition duration-300"
+                ><i class="fab fa-facebook-f text-2xl"></i
+              ></a>
+              <a
+                href="https://x.com/chipy_corbaz"
+                target="_blank"
+                aria-label="Síguenos en X"
+                class="text-white hover:opacity-80 transition duration-300"
+                ><i class="fab fa-x-twitter text-2xl"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/juliocorbaz/"
+                target="_blank"
+                aria-label="Síguenos en Instagram"
+                class="text-[#E4405F] hover:opacity-80 transition duration-300"
+                ><i class="fab fa-instagram text-2xl"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/@juliocorbaz"
+                target="_blank"
+                aria-label="Síguenos en Youtube"
+                class="text-[#FF0000] hover:opacity-80 transition duration-300"
+                ><i class="fab fa-youtube text-2xl"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@chipy.mdp"
+                target="_blank"
+                aria-label="Síguenos en TikTok"
+                class="text-[#EE1D52] hover:opacity-80 transition duration-300"
+                ><i class="fab fa-tiktok text-2xl"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/julio-corbaz/"
+                target="_blank"
+                aria-label="Síguenos en LinkedIn"
+                class="text-[#0A66C2] hover:opacity-80 transition duration-300"
+                ><i class="fab fa-linkedin-in text-2xl"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <script>
+          const dateDisplay = document.getElementById("date-display");
+
+          const currentDate = new Date();
+          const month = currentDate.getMonth() + 1;
+          const year = currentDate.getFullYear();
+
+          // Obtener la hora y los minutos (ahora como cadenas para evitar errores de tipo)
+          const hours = String(currentDate.getHours()).padStart(2, "0");
+          const minutes = String(currentDate.getMinutes()).padStart(2, "0");
+
+          // Formatear la fecha y la hora
+          const formattedDateTime = `${month}/${year} ${hours}:${minutes}`;
+
+          // Evitar posible null: comprobar antes de usar
+          if (dateDisplay) {
+            dateDisplay.textContent = formattedDateTime;
+          }
+        </script>
+      </footer>
+
+      <!-- Font Awesome v7.0.1 JS (opcional para íconos dinámicos) -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+    </div>
+  </body>
+</html>
